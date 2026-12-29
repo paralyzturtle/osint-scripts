@@ -1,6 +1,4 @@
-# Python-CLI-Scripts
-
-This repository contains Python scripts specifically designed for automating workflows, and creating my own OSINT (Open Source Intelligence) tools, and other scripts for daily use. Each script is self-contained.
+Small-scale CLI scripts for automating workflows, OSINT tools, etc. Each script is self-contained.
 
 Script Details:
 - Webscrapper
